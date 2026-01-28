@@ -1,0 +1,12 @@
+2026-01-28 09:06:40,259 - crawler.manager - INFO - 开始自动发现爬虫...
+2026-01-28 09:06:40,262 - crawler.manager - INFO - 发现有效爬虫类: BizhihuiCrawler 来自 bizhihui_crawler.py
+2026-01-28 09:06:40,262 - crawler.api - INFO - Registered crawler: bizhihui
+2026-01-28 09:06:40,263 - crawler.manager - INFO - 成功注册爬虫: bizhihui (https://www.bizhihui.com/)
+2026-01-28 09:06:40,264 - crawler.manager - INFO - 发现有效爬虫类: FourKCrawler 来自 fourk_crawler.py
+2026-01-28 09:06:40,264 - crawler.api - INFO - Registered crawler: 4kwallpapers
+2026-01-28 09:06:40,265 - crawler.manager - INFO - 成功注册爬虫: 4kwallpapers (https://4kwallpapers.com/)
+2026-01-28 09:06:40,266 - crawler.manager - INFO - 发现有效爬虫类: WallhavenCrawler 来自 wallhaven_crawler.py
+2026-01-28 09:06:40,269 - crawler.api - INFO - Registered crawler: wallhaven
+2026-01-28 09:06:40,270 - crawler.manager - INFO - 成功注册爬虫: wallhaven (https://wallhaven.cc/)
+2026-01-28 09:06:40,270 - crawler.manager - INFO - 自动发现并注册了 3 个爬虫
+2026-01-28 09:06:40,270 - crawler.manager - INFO - 已注册爬虫: ['bizhihui', '4kwallpapers', 'wallhaven']

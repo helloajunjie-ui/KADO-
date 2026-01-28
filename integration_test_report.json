@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-01-28T08:41:33.921922",
+  "total_tests": 7,
+  "passed_tests": 7,
+  "success_rate": 100.0,
+  "test_results": {
+    "核心模块导入": true,
+    "数据库模块导入": true,
+    "后台系统": true,
+    "数据库操作": true,
+    "Web集成": true,
+    "性能监控": true,
+    "完整系统工作流": true
+  }
+}
